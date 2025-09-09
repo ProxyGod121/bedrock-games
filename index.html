@@ -8,6 +8,9 @@
     <link rel="stylesheet" href="stlye.css">
 </head>
 <style>
+    body{
+        overflow-x: hidden;
+    }
     .button {
         height: 250px;
         width: 250px;
@@ -69,10 +72,73 @@
         background-repeat: no-repeat;
         background-size:contain;
     }
+    #retro-bowl{
+        background-image: url("RetroBow1.webp");
+        
+        background-repeat: no-repeat;
+        background-size:contain;
+    }
+    #navname{
+        height: 100%;
+        width: 100vh;
+    }
+    #nav{
+        margin: 0px;
+        padding: 0%;
+        border: 20px;
+        border-color: rgb(187, 77, 77);;
+        height: 20vh;
+        width: 100%;
+        background-color: rgb(187, 77, 77);
+    }
+    #somthing {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        background-color:  rgb(187, 77, 77);
+    }
+    #somthin {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content:flex-end;
+        
+       
+    }
+    
 
 
 </style>
 <body>
+    
+    
+   <header>
+       <nav>
+            <div id="navname"></div>
+                <div id="somthing">
+                    
+                    <h1>
+                        Bedrock Games
+                    </h1>
+                    <div id="somthin">
+                        <li id="game"><a href="index.html">Games</a></li>
+                        <br>
+                        <li id=" apps"><a href="apps.html" >Apps</a></li>
+                    </div>
+                </div>
+                    
+            </div>
+        </nav>
+   </header>
+    
+    
+    
+    
+    
+    
     <div id=" container">
         <div id="content">
             
@@ -84,9 +150,6 @@
                     pleas dont give me ISS
                     <br>
                     This site is better than Cap_Prime
-                    <br>
-                    cap_prime sucks
-                    
                 </h1>
             </center>
         </div>
@@ -102,7 +165,7 @@
         <button class="button" id="baseball" onclick="baseballbro()"></button>
         <button class="button" id="rooftop" onclick="rooftop()"></button>
         <button class="button" id="eggycar" onclick="eggycar()" ></button>
-        <button class="button"></button>
+        <button class="button" id="retro-bowl" onclick="retrobowl()"></button>
         <button class="button"></button>
         <button class="button"></button>
         <button class="button"></button>
@@ -190,6 +253,16 @@
         function eggycar() {
             var win2 = window.open('','_blank','about:blank')
             var url = "https://hva2021.github.io/eggy-car/index.html"
+            var iframe = win2.document.createElement('iframe')
+            iframe.style.width = "100%";
+            iframe.style.height = "100%";
+            iframe.style.border = "none";
+            iframe.src = url
+            win2.document.body.appendChild(iframe)
+        }
+        function retrobowl() {
+            var win2 = window.open('','_blank','about:blank')
+            var url = "https://retrobowl.me/iframe/retro-bowl/latest2.html"
             var iframe = win2.document.createElement('iframe')
             iframe.style.width = "100%";
             iframe.style.height = "100%";
